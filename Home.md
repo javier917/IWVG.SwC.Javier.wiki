@@ -1,5 +1,6 @@
-# Requisitos:
-La aplicación deberá contar con los siguientes requisitos:
+ 
+
+# Realizar las siguientes mejoras con su respectivo test :
 
 ### Feature#01
 Añadir los métodos pertinentes, en la clase Point para poder modificar tanto la coordenada x, como la coordenada y, con sus respectivos test.
