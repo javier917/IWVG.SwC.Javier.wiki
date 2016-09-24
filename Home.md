@@ -19,5 +19,5 @@ Crear un nuevo método en la clase Fraction, llamado **isEquivalente**, que comp
 Crear un nuevo método en la clase Fraction, llamado **mayor**, que compruebe que la fracción es mayor que otra dada.
 
 ### Feature#06
-Crear un nuevo método en la clase Fraction, llamado **suma**, que sume la fracción es mayor que otra dada.
+Crear un nuevo método en la clase Fraction, llamado **suma**, que sume la fracción con otra fracción dada.
 
